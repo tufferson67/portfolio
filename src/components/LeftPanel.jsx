@@ -7,7 +7,7 @@ import LinkedinLogo from "../assets/LinkedinLogo.jpg";
 export default function LeftPanel() {
   const [activeSection, setActiveSection] = useState("about");
   const [cvHovered, setCvHovered] = useState(false);
-  const githubLink = "https://github.com/aeschyluos";
+  const githubLink = "https://github.com/tufferson67";
   const email = "kharonpratama@gmail.com";
   const resume =
     "https://drive.google.com/file/d/1xlMQuT_6p52FlcMpr_yfB-Qj5kpMnVdc/view?usp=sharing";
@@ -38,7 +38,7 @@ export default function LeftPanel() {
 
     const observer = new IntersectionObserver(
       observerCallback,
-      observerOptions
+      observerOptions,
     );
 
     navItems.forEach((item) => {
@@ -71,7 +71,7 @@ export default function LeftPanel() {
             marginBottom: "2rem",
           }}
         >
-          I'm looking for <span className="text-fg">internships</span>.
+          Currently interning @ <span className="text-fg">Adira Finance</span>.
         </p>
 
         <nav

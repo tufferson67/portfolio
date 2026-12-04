@@ -168,7 +168,7 @@ export default function RightPanel() {
               applications and backend services. Modeling and optimizing data
               with <span className="text-fg">MongoDB</span> and{" "}
               <span className="text-fg">MySQL</span>, packaging and deploying
-              via Docker.
+              via <span className="text-fg">Docker</span>.
             </p>
 
             <p className="text-muted leading-relaxed">
